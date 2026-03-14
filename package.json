@@ -1,0 +1,22 @@
+{
+  "name": "deficredit",
+  "version": "1.0.0",
+  "description": "链上信用评分系统 - On-chain Credit Scoring",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.js",
+    "graph-codegen": "graph codegen",
+    "graph-build": "graph build",
+    "graph-deploy": "graph deploy"
+  },
+  "keywords": ["defi", "credit", "scoring", "ethereum", "web3"],
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0"
+  }
+}
